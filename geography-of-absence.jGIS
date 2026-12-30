@@ -1,0 +1,1003 @@
+{
+  "annotations": {},
+  "layerTree": [
+    "c2b74abc-b582-59e9-8678-c6166e90a21f",
+    "6b83c8fb-b1f9-50b7-8aa8-667009ea88de",
+    "89c2ddde-b507-5d84-9b5c-e409ef80b3d3",
+    "4a910412-0d16-50b9-8f61-2c58453c8453",
+    "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+    "f8826f4d-ac56-5ae5-b158-f10481b39356",
+    "4a20ae50-9ba8-5a29-9965-b79cde3ff882",
+    "358d9848-df39-5a64-9d37-91f8d63fbdb8",
+    "f21bdefa-ed89-5086-aa59-49fd9d7f62aa",
+    "7be0ef08-9090-5568-a279-a36074d630eb",
+    "16fe7ed0-8301-514f-b6fd-98e7d773f0d6",
+    "eb597e19-8833-5e66-9dc8-3527b1fdd0af",
+    "494c169c-620f-5cc5-b97b-7121b961053c",
+    "5eed48e9-f9fd-5188-9f9f-fecf12e85f90",
+    "0fcaae7a-e45c-5e95-b701-2f535d0b668b",
+    "1bbdfefd-0447-563d-a210-544b2b594ad2",
+    "cfb0a0e5-46a2-5351-8127-dc025832f127",
+    "835da68a-5314-5dc6-b471-9cc78e443105",
+    "7125418a-3c78-5016-b5f0-0cf65d691fbf",
+    "32bb8e18-cb96-5a10-a9ca-614f70b318c1",
+    "19b9446f-c644-59cd-80dd-56f8fe1b06c1",
+    "3e38e300-0e0b-5c90-87fe-c19b98a2f6e0",
+    "52635c2e-c9fe-5b39-9373-ad32b8f8e76a"
+  ],
+  "layers": {
+    "0fcaae7a-e45c-5e95-b701-2f535d0b668b": {
+      "name": "Turtles",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*The Environment*\n\n**Beyond local consumption, sea turtle eggs are trafficked by organized crime networks. For individuals in impoverished coastal regions, poaching offers a source of income.**",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 10.400000000000002,
+        "layerOverride": [
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "f21bdefa-ed89-5086-aa59-49fd9d7f62aa",
+            "visible": true
+          }
+        ],
+        "longitude": -83.60000000000001,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 9.0
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "16fe7ed0-8301-514f-b6fd-98e7d773f0d6": {
+      "name": "Callout: northern coast",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "9d0f1968-265f-57b1-9bbc-e3139727b020",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "8a0de9a9-58a6-504b-9955-0e81c96a3556",
+              "rules": [
+                {
+                  "id": "aa67ad17-638d-56b7-847c-4a40042454aa",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            60.0,
+                            160.0,
+                            90.0,
+                            0.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            60.0,
+                            160.0,
+                            90.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 2.0
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "19b9446f-c644-59cd-80dd-56f8fe1b06c1": {
+      "name": "Present Day: Flooding",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*Lived Experience*\n\n[![Inundaciones golpean a la provincia de Lim\u00f3n](https://i.ytimg.com/vi/G1l_FOXCLAk/hqdefault.jpg)](https://www.youtube.com/watch?v=G1l_FOXCLAk)\n\n[\u25b6 Inundaciones golpean a la provincia de Lim\u00f3n](https://www.youtube.com/watch?v=G1l_FOXCLAk)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.950000000000005,
+        "layerOverride": [
+          {
+            "opacity": 1.0,
+            "targetLayer": "89c2ddde-b507-5d84-9b5c-e409ef80b3d3",
+            "visible": true
+          },
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7be0ef08-9090-5568-a279-a36074d630eb",
+            "visible": true
+          }
+        ],
+        "longitude": -83.2,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 9.6
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "1bbdfefd-0447-563d-a210-544b2b594ad2": {
+      "name": "Maritime",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*The Environment*\n\n**\u201cPut U.S. military bases in Lim\u00f3n, Puntarenas, and Guanacaste, and take those drug lords away,\u201d**\n\nTraffickers utilize speedboats (\"go-fast\" vessels) and semi-submersibles to ferry cocaine and marijuana from Colombia's Caribbean coast up to remote, unpatrolled beach landing zones around the southern Caribbean region of Costa Rica (especially Cahuita).",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.950000000000005,
+        "layerOverride": [
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "f21bdefa-ed89-5086-aa59-49fd9d7f62aa",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "358d9848-df39-5a64-9d37-91f8d63fbdb8",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7be0ef08-9090-5568-a279-a36074d630eb",
+            "visible": true
+          }
+        ],
+        "longitude": -83.7,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "32bb8e18-cb96-5a10-a9ca-614f70b318c1": {
+      "name": "Homes",
+      "parameters": {
+        "content": {
+          "contentMode": "markdown",
+          "markdown": "## Lived Experience: Homes\n\n**Due to the heavy rains, homes were often built on stilts. However, these became costly and increased poverty has resulted in homes built on low lying land.**\n\n![A weathered two-storey wooden house raised on short posts](images/house.jpg)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.950000000000005,
+        "layerOverride": [],
+        "longitude": -83.2,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 9.6
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "358d9848-df39-5a64-9d37-91f8d63fbdb8": {
+      "name": "Maritime boundaries",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "d064757d-7855-57dc-b390-889b14457b3c"
+      },
+      "type": "RasterLayer",
+      "visible": false
+    },
+    "3e38e300-0e0b-5c90-87fe-c19b98a2f6e0": {
+      "name": "Resilience",
+      "parameters": {
+        "content": {
+          "contentMode": "markdown",
+          "markdown": "# *And still...joy persists*\n\n[![NOWHERE LIKE LIMON... ( LENKY )](https://i.ytimg.com/vi/Hpgn3HDIJyw/hqdefault.jpg)](https://www.youtube.com/watch?v=Hpgn3HDIJyw)\n\n[\u25b6 NOWHERE LIKE LIMON... ( LENKY )](https://www.youtube.com/watch?v=Hpgn3HDIJyw)\n\n[Photos on Instagram](https://www.instagram.com/p/DcHngALDd5s/)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.950000000000005,
+        "layerOverride": [],
+        "longitude": -83.2,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 9.6
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "494c169c-620f-5cc5-b97b-7121b961053c": {
+      "name": "Peatland",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*The Environment*\n\n**Healthy peatlands support many unique, endemic and threatened species, help filter drinking water and lessen flood risks by acting like a sponge.**",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          }
+        ],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "4a20ae50-9ba8-5a29-9965-b79cde3ff882": {
+      "name": "Schools in Lim\u00f3n (OpenStreetMap)",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "7cd5ee5f-12b7-5404-aad1-eafba7e31091",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "b539edd8-29e3-5c5d-89de-35308953760d",
+              "rules": [
+                {
+                  "id": "36dd39fe-b986-58f0-bee2-f9dab1b7c6bc",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "circle-fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            212.0,
+                            104.0,
+                            105.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            35.0,
+                            35.0,
+                            35.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-radius"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 3.0
+                        },
+                        "scheme": "constant_num"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 0.5
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "4a910412-0d16-50b9-8f61-2c58453c8453": {
+      "name": "Peatlands",
+      "parameters": {
+        "opacity": 0.8,
+        "source": "a6b84215-bcc7-55e9-8375-c7d784820db9",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "91666a6b-fb9c-5388-877f-548f767a3d3c",
+              "rules": [
+                {
+                  "id": "2ba04d80-f4b6-5220-9d27-b9cf94b4d844",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            61.0,
+                            91.0,
+                            38.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            35.0,
+                            35.0,
+                            35.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 0.8
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "52635c2e-c9fe-5b39-9373-ad32b8f8e76a": {
+      "name": "Resources",
+      "parameters": {
+        "content": {
+          "contentMode": "markdown",
+          "markdown": "## Resources\n\n- [A probabilistic map of Costa Rican peatlands](https://zenodo.org/records/14194723)\n- [Inter-nesting area use, migratory routes, and foraging grounds for hawksbill turtles](https://purr.purdue.edu/publications/4740/1)\n- [SISTEMA NACIONAL DE INFORMACI\u00d3N TERRITORIAL](https://www.snitcr.go.cr/)\n- [Indigenous territories](https://data.globalforestwatch.org/datasets/39a2cb050364414ab9c01fe0f5be9d0d_5/explore?location=9.470663%2C-84.087593%2C8)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "5eed48e9-f9fd-5188-9f9f-fecf12e85f90": {
+      "name": "Indigenous",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*The Environment*\n\n**Twelve ethnic groups exist, although only six languages have survived and are now encouraged by government legislation that allows for bilingual education. The two largest groups are the Cabecares and the Bribris. Compared to the rest of the society the indigenous population generally lacks access to schools, health care, electricity and drinking water.**",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          }
+        ],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "6b83c8fb-b1f9-50b7-8aa8-667009ea88de": {
+      "name": "Place names",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "6ce93092-c233-5ee4-aad3-a5ac600ccc5d"
+      },
+      "type": "RasterLayer",
+      "visible": true
+    },
+    "7125418a-3c78-5016-b5f0-0cf65d691fbf": {
+      "name": "Roads",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*Lived Experience*\n\n**1 highway connects the Caribbean region with the rest of the country.**\n\n**However, landslides due to heavy rains frequently close off that sole highway. Local roads also pose risks during the rainy season.**",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [
+          {
+            "opacity": 1.0,
+            "targetLayer": "89c2ddde-b507-5d84-9b5c-e409ef80b3d3",
+            "visible": true
+          },
+          {
+            "opacity": 0.8,
+            "targetLayer": "4a910412-0d16-50b9-8f61-2c58453c8453",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "7be0ef08-9090-5568-a279-a36074d630eb",
+            "visible": true
+          }
+        ],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "7be0ef08-9090-5568-a279-a36074d630eb": {
+      "name": "Callout: Lim\u00f3n",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "575fd780-cf32-5c0d-ac98-28b8151bc7f5",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "aec93c68-f22a-595d-8395-04abc525275f",
+              "rules": [
+                {
+                  "id": "3378d4b9-580f-55a1-a379-9808f85ad065",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            200.0,
+                            30.0,
+                            30.0,
+                            0.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            200.0,
+                            30.0,
+                            30.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 2.5
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d": {
+      "name": "Indigenous Territories",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "f151af9e-d066-50b2-90ab-3c8525a1ee68",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "67b6b282-5320-5317-953d-dfda835b2e3b",
+              "rules": [
+                {
+                  "id": "833a3af0-1051-50df-a260-01aa7d6a7eaa",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            55.0,
+                            126.0,
+                            184.0,
+                            0.3
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            55.0,
+                            126.0,
+                            184.0,
+                            1.0
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 1.8
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "835da68a-5314-5dc6-b471-9cc78e443105": {
+      "name": "Schooling",
+      "parameters": {
+        "content": {
+          "contentMode": "map",
+          "markdown": "*Lived Experience*\n\n**\"Years of budget cuts have left some gaps with schools and regions of the country have a highly variable quality of education. Hundreds of \u201csingle teacher elementary schools\u201d still exist in rural areas.\"**",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [
+          {
+            "opacity": 1.0,
+            "targetLayer": "7d38134e-abb7-51f5-b5a3-fc96c8b8eb5d",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "f8826f4d-ac56-5ae5-b158-f10481b39356",
+            "visible": true
+          },
+          {
+            "opacity": 1.0,
+            "targetLayer": "16fe7ed0-8301-514f-b6fd-98e7d773f0d6",
+            "visible": true
+          }
+        ],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "89c2ddde-b507-5d84-9b5c-e409ef80b3d3": {
+      "name": "Roads",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "9959c21c-c394-5410-9eaa-c2ab01983ec7"
+      },
+      "type": "RasterLayer",
+      "visible": false
+    },
+    "c2b74abc-b582-59e9-8678-c6166e90a21f": {
+      "name": "Light basemap",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "81e2118c-e0f1-5ca2-aae8-c9587765a1d8"
+      },
+      "type": "RasterLayer",
+      "visible": true
+    },
+    "cfb0a0e5-46a2-5351-8127-dc025832f127": {
+      "name": "Roots of Lim\u00f3n",
+      "parameters": {
+        "content": {
+          "contentMode": "markdown",
+          "markdown": "## Roots of Lim\u00f3n\n\n[![Roots of Lim\u00f3n: Afro-Caribbean Voices](https://i.ytimg.com/vi/J9S-o8THfNY/hqdefault.jpg)](https://www.youtube.com/watch?v=J9S-o8THfNY)\n\n[\u25b6 Roots of Lim\u00f3n: Afro-Caribbean Voices](https://www.youtube.com/watch?v=J9S-o8THfNY)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.950000000000005,
+        "layerOverride": [],
+        "longitude": -83.2,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 9.6
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "eb597e19-8833-5e66-9dc8-3527b1fdd0af": {
+      "name": "Start Here",
+      "parameters": {
+        "content": {
+          "contentMode": "markdown",
+          "markdown": "# The Geography of Absence: State Underinvestment and Environmental Justice in Caribbean Costa Rica\n\nMy project asks how state underinvestment is distributed along Costa Rica\u2019s Caribbean coast and how that geography of neglect relates to the environmental and security burdens placed on the region\u2019s Afro-Caribbean and Indigenous communities. Typically, this coast is only made visible through what outside institutions and outsiders can gain from it - as a conservation zone, as a region for good food and good times, and most recently, as an excellent zone for drug trafficking. My project intends to reverse that attention and instead look at where the state is absent, where communities have suffered years of neglect, and make visible the factors that contributed to the current state of the region.\n\n## *Pick a soundtrack*\n\n[![Zancudo](https://i.ytimg.com/vi/9FaxlPvgBMQ/hqdefault.jpg)](https://www.youtube.com/watch?v=9FaxlPvgBMQ)\n\n[\u25b6 Zancudo](https://www.youtube.com/watch?v=9FaxlPvgBMQ)\n\n*Tells the story of having to deal with the mosquitos that carried dengue when building the railroad.*\n\n![Workers building the railroad](images/railroad.jpg)\n\n[![Cabin In The Wata](https://i.ytimg.com/vi/OgLiGBjv0FE/hqdefault.jpg)](https://www.youtube.com/watch?v=OgLiGBjv0FE)\n\n[\u25b6 Cabin In The Wata](https://www.youtube.com/watch?v=OgLiGBjv0FE)\n\n*Tells the story of the people who built cabins in the water due to being pushed out to create the national park.*\n\n![Wooden posts standing in the sea off a beach](images/beach.jpg)",
+          "paneAlignment": "start",
+          "panelWidth": "32%"
+        },
+        "latitude": 9.750000000000004,
+        "layerOverride": [],
+        "longitude": -84.3,
+        "transition": {
+          "time": 1.5,
+          "type": "smooth"
+        },
+        "zoom": 8.2
+      },
+      "type": "StorySegmentLayer",
+      "visible": true
+    },
+    "f21bdefa-ed89-5086-aa59-49fd9d7f62aa": {
+      "name": "Hawksbill turtles",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "cc1d8db5-d00d-5acb-82c8-a6964b92c0e8",
+        "symbologyState": {
+          "layers": [
+            {
+              "id": "8a437924-1587-51d4-99e8-1895851d05ba",
+              "rules": [
+                {
+                  "id": "a195bd1d-17a8-55cc-9043-02890a38f6d2",
+                  "mappings": [
+                    {
+                      "encodings": [
+                        "circle-fill-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            27.0,
+                            94.0,
+                            32.0,
+                            0.85
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-stroke-color"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": [
+                            255.0,
+                            255.0,
+                            255.0,
+                            0.9
+                          ]
+                        },
+                        "scheme": "constant_rgba"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-radius"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 4.0
+                        },
+                        "scheme": "constant_num"
+                      }
+                    },
+                    {
+                      "encodings": [
+                        "circle-stroke-width"
+                      ],
+                      "scale": {
+                        "params": {
+                          "value": 0.8
+                        },
+                        "scheme": "constant_num"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "type": "VectorLayer",
+      "visible": false
+    },
+    "f8826f4d-ac56-5ae5-b158-f10481b39356": {
+      "name": "Schools",
+      "parameters": {
+        "opacity": 1.0,
+        "source": "43410050-1ff1-574a-8f7b-28ad4264439a"
+      },
+      "type": "RasterLayer",
+      "visible": false
+    }
+  },
+  "metadata": {},
+  "options": {
+    "bearing": 0.0,
+    "extent": [
+      -9372928.542375447,
+      1049999.812050491,
+      -9150634.725625278,
+      1176477.328477311
+    ],
+    "latitude": 9.950000000000003,
+    "longitude": -83.2,
+    "pitch": 0.0,
+    "projection": "EPSG:3857",
+    "zoom": 9.6
+  },
+  "presets": {},
+  "schemaVersion": "0.7.4",
+  "sources": {
+    "43410050-1ff1-574a-8f7b-28ad4264439a": {
+      "name": "Schools Source",
+      "parameters": {
+        "attribution": "SNIT / IGN Costa Rica",
+        "params": {
+          "layers": "IGN_25:edificacionesprominentes_25k"
+        },
+        "url": "https://geos.snitcr.go.cr/be/IGN_25/wms?SLD_BODY=%3CStyledLayerDescriptor%20version%3D%221.0.0%22%3E%3CNamedLayer%3E%3CName%3EIGN_25%3Aedificacionesprominentes_25k%3C%2FName%3E%3CUserStyle%3E%3CFeatureTypeStyle%3E%3CRule%3E%3CPointSymbolizer%3E%3CGraphic%3E%3CMark%3E%3CWellKnownName%3Ecircle%3C%2FWellKnownName%3E%3CFill%3E%3CCssParameter%20name%3D%22fill%22%3E%23d46869%3C%2FCssParameter%3E%3C%2FFill%3E%3CStroke%3E%3CCssParameter%20name%3D%22stroke%22%3E%23232323%3C%2FCssParameter%3E%3CCssParameter%20name%3D%22stroke-width%22%3E0.5%3C%2FCssParameter%3E%3C%2FStroke%3E%3C%2FMark%3E%3CSize%3E6%3C%2FSize%3E%3C%2FGraphic%3E%3C%2FPointSymbolizer%3E%3C%2FRule%3E%3C%2FFeatureTypeStyle%3E%3C%2FUserStyle%3E%3C%2FNamedLayer%3E%3C%2FStyledLayerDescriptor%3E&CQL_FILTER=nom_objeto%3D%27CENTRO%20EDUCATIVO%27"
+      },
+      "type": "WmsTileSource"
+    },
+    "575fd780-cf32-5c0d-ac98-28b8151bc7f5": {
+      "name": "Callout: Lim\u00f3n Source",
+      "parameters": {
+        "path": "data/callout_limon.geojson"
+      },
+      "type": "GeoJSONSource"
+    },
+    "6ce93092-c233-5ee4-aad3-a5ac600ccc5d": {
+      "name": "Place names Source",
+      "parameters": {
+        "attribution": "Esri, HERE, Garmin, OpenStreetMap contributors",
+        "maxZoom": 16.0,
+        "minZoom": 0.0,
+        "provider": "Esri",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+        "urlParameters": {}
+      },
+      "type": "RasterSource"
+    },
+    "7cd5ee5f-12b7-5404-aad1-eafba7e31091": {
+      "name": "Schools in Lim\u00f3n (OpenStreetMap) Source",
+      "parameters": {
+        "path": "data/schools_limon.geojson"
+      },
+      "type": "GeoJSONSource"
+    },
+    "81e2118c-e0f1-5ca2-aae8-c9587765a1d8": {
+      "name": "Light basemap Source",
+      "parameters": {
+        "attribution": "Esri, HERE, Garmin, OpenStreetMap contributors",
+        "maxZoom": 16.0,
+        "minZoom": 0.0,
+        "provider": "Esri",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        "urlParameters": {}
+      },
+      "type": "RasterSource"
+    },
+    "9959c21c-c394-5410-9eaa-c2ab01983ec7": {
+      "name": "Roads Source",
+      "parameters": {
+        "attribution": "SNIT / IGN Costa Rica",
+        "params": {
+          "layers": "IGN_25:transporteterrestre_25k"
+        },
+        "url": "https://geos.snitcr.go.cr/be/IGN_25/wms?SLD_BODY=%3CStyledLayerDescriptor%20version%3D%221.0.0%22%3E%3CNamedLayer%3E%3CName%3EIGN_25%3Atransporteterrestre_25k%3C%2FName%3E%3CUserStyle%3E%3CFeatureTypeStyle%3E%3CRule%3E%3CLineSymbolizer%3E%3CStroke%3E%3CCssParameter%20name%3D%22stroke%22%3E%238d5a99%3C%2FCssParameter%3E%3CCssParameter%20name%3D%22stroke-width%22%3E0.8%3C%2FCssParameter%3E%3C%2FStroke%3E%3C%2FLineSymbolizer%3E%3C%2FRule%3E%3C%2FFeatureTypeStyle%3E%3C%2FUserStyle%3E%3C%2FNamedLayer%3E%3C%2FStyledLayerDescriptor%3E"
+      },
+      "type": "WmsTileSource"
+    },
+    "9d0f1968-265f-57b1-9bbc-e3139727b020": {
+      "name": "Callout: northern coast Source",
+      "parameters": {
+        "path": "data/callout_caribbean.geojson"
+      },
+      "type": "GeoJSONSource"
+    },
+    "a6b84215-bcc7-55e9-8375-c7d784820db9": {
+      "name": "Peatlands Source",
+      "parameters": {
+        "path": "data/peatlands.geojson"
+      },
+      "type": "GeoJSONSource"
+    },
+    "cc1d8db5-d00d-5acb-82c8-a6964b92c0e8": {
+      "name": "Hawksbill turtles Source",
+      "parameters": {
+        "path": "data/turtles.geojson"
+      },
+      "type": "GeoJSONSource"
+    },
+    "d064757d-7855-57dc-b390-889b14457b3c": {
+      "name": "Maritime boundaries Source",
+      "parameters": {
+        "attribution": "SNIT / IGN Costa Rica",
+        "params": {
+          "layers": "IGN_SIGI_BASE_CO:limite_internacional_maritimo"
+        },
+        "url": "https://geos.snitcr.go.cr/be/IGN_SIGI_BASE_CO/wms?SLD_BODY=%3CStyledLayerDescriptor%20version%3D%221.0.0%22%3E%3CNamedLayer%3E%3CName%3EIGN_SIGI_BASE_CO%3Alimite_internacional_maritimo%3C%2FName%3E%3CUserStyle%3E%3CFeatureTypeStyle%3E%3CRule%3E%3CLineSymbolizer%3E%3CStroke%3E%3CCssParameter%20name%3D%22stroke%22%3E%23868686%3C%2FCssParameter%3E%3CCssParameter%20name%3D%22stroke-width%22%3E2%3C%2FCssParameter%3E%3C%2FStroke%3E%3C%2FLineSymbolizer%3E%3C%2FRule%3E%3C%2FFeatureTypeStyle%3E%3C%2FUserStyle%3E%3C%2FNamedLayer%3E%3C%2FStyledLayerDescriptor%3E"
+      },
+      "type": "WmsTileSource"
+    },
+    "f151af9e-d066-50b2-90ab-3c8525a1ee68": {
+      "name": "Indigenous Territories Source",
+      "parameters": {
+        "path": "data/indigenous_territories.geojson"
+      },
+      "type": "GeoJSONSource"
+    }
+  },
+  "stories": {
+    "3d669e1d-8558-57d5-a016-be214db9789d": {
+      "markdownSegmentGap": true,
+      "showGradient": false,
+      "storySegments": [
+        "eb597e19-8833-5e66-9dc8-3527b1fdd0af",
+        "494c169c-620f-5cc5-b97b-7121b961053c",
+        "5eed48e9-f9fd-5188-9f9f-fecf12e85f90",
+        "0fcaae7a-e45c-5e95-b701-2f535d0b668b",
+        "1bbdfefd-0447-563d-a210-544b2b594ad2",
+        "cfb0a0e5-46a2-5351-8127-dc025832f127",
+        "835da68a-5314-5dc6-b471-9cc78e443105",
+        "7125418a-3c78-5016-b5f0-0cf65d691fbf",
+        "32bb8e18-cb96-5a10-a9ca-614f70b318c1",
+        "19b9446f-c644-59cd-80dd-56f8fe1b06c1",
+        "3e38e300-0e0b-5c90-87fe-c19b98a2f6e0",
+        "52635c2e-c9fe-5b39-9373-ad32b8f8e76a"
+      ],
+      "storyType": "Vertical Scroll",
+      "title": "The Geography of Absence"
+    }
+  },
+  "viewState": {}
+}
