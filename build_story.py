@@ -138,6 +138,25 @@ def video(vid, title):
     return f"[![{title}](https://i.ytimg.com/vi/{vid}/hqdefault.jpg)]({url})\n\n[▶ {title}]({url})"
 
 
+def song(vid, title, caption, image, alt):
+    """One column of the "Pick a soundtrack" section."""
+    url = f"https://www.youtube.com/watch?v={vid}"
+    return ('<td style="width: 50%; border: none; background: transparent; vertical-align: top; '
+            'text-align: center; white-space: normal">'
+            f'<a href="{url}"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{title}"></a>'
+            f'<p><a href="{url}">▶ {title}</a></p><p><em>{caption}</em></p><img src="{image}" alt="{alt}"></td>')
+
+
+SOUNDTRACKS = "\n".join([
+    '<table style="width: 100%; border: none"><tbody><tr style="background: transparent">',
+    song("9FaxlPvgBMQ", "Zancudo",
+         "Tells the story of having to deal with the mosquitos that carried dengue when building the railroad.",
+         "images/railroad.jpg", "Workers building the railroad"),
+    song("OgLiGBjv0FE", "Cabin In The Wata",
+         "Tells the story of the people who built cabins in the water due to being pushed out to create the national park.",
+         "images/beach.jpg", "Wooden posts standing in the sea off a beach"),
+    "</tr></tbody></table>"])
+
 COUNTRY = (-84.3, 9.75, 8.2)
 NORTH_COAST = (-83.6, 10.4, 9.0)
 LIMON = (-83.2, 9.95, 9.6)
@@ -149,17 +168,7 @@ My project asks how state underinvestment is distributed along Costa Rica’s Ca
 
 ## *Pick a soundtrack*
 
-{video("9FaxlPvgBMQ", "Zancudo")}
-
-*Tells the story of having to deal with the mosquitos that carried dengue when building the railroad.*
-
-![Workers building the railroad](images/railroad.jpg)
-
-{video("OgLiGBjv0FE", "Cabin In The Wata")}
-
-*Tells the story of the people who built cabins in the water due to being pushed out to create the national park.*
-
-![Wooden posts standing in the sea off a beach](images/beach.jpg)
+{SOUNDTRACKS}
 """, COUNTRY, mode="markdown")
 
 segment("Peatland", """
